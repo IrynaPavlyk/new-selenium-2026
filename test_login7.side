@@ -1,0 +1,455 @@
+{
+  "id": "6d0729a1-f9a4-40a9-8345-64de31ce42bb",
+  "version": "2.0",
+  "name": "test_login",
+  "url": "https://www.greencity.cx.ua",
+  "tests": [{
+    "id": "865adcb2-f399-411c-b62f-4224a8ae49d6",
+    "name": "login111",
+    "commands": [{
+      "id": "ac5b2a3d-c17d-4db7-8e94-a2e0c30724e1",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5216a7eb-264a-4bbb-962e-1f7baa2f20bd",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1052x696",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "66b11289-8667-41ae-af4a-962552787213",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Green City",
+      "targets": [
+        ["linkText=Green City", "linkText"],
+        ["css=.nav-left-list:nth-child(4) > .url-name", "css:finder"],
+        ["xpath=//a[contains(text(),'Green City')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '#/greenCity')]", "xpath:href"],
+        ["xpath=//li[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Green City')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4ee9e7e7-b9e8-4750-b1a9-2dec3539ce69",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,545)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b72b2012-f11d-49f0-b5e9-a283029adb26",
+      "comment": "",
+      "command": "click",
+      "target": "css=.header_sign-up-btn > span",
+      "targets": [
+        ["css=.header_sign-up-btn > span", "css:finder"],
+        ["xpath=//li[2]/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Sign up')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "545168d1-2ae1-44ba-ba38-df66f6f7b461",
+      "comment": "",
+      "command": "click",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=email", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/input", "xpath:idRelative"],
+        ["xpath=//form/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e67fb59f-6d8a-409c-83e7-eb3efebf0c57",
+      "comment": "",
+      "command": "type",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=email", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/input", "xpath:idRelative"],
+        ["xpath=//form/input", "xpath:position"]
+      ],
+      "value": "iryna.pav123109@gmail.com"
+    }, {
+      "id": "cec7671d-e1d0-4ddb-9988-96d6c4c8bed2",
+      "comment": "",
+      "command": "click",
+      "target": "id=firstName",
+      "targets": [
+        ["id=firstName", "id"],
+        ["name=firstName", "name"],
+        ["css=#firstName", "css:finder"],
+        ["xpath=//input[@id='firstName']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "811016ca-e54d-452d-bf87-4405275facc4",
+      "comment": "",
+      "command": "type",
+      "target": "id=firstName",
+      "targets": [
+        ["id=firstName", "id"],
+        ["name=firstName", "name"],
+        ["css=#firstName", "css:finder"],
+        ["xpath=//input[@id='firstName']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "Iryna"
+    }, {
+      "id": "5b0499bc-ebb4-4d2b-9b53-89cbebd8b9a3",
+      "comment": "",
+      "command": "click",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=form-control password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//form/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "22d75af9-080d-4bfd-bfa7-cf940885b739",
+      "comment": "",
+      "command": "type",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=form-control password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//form/div/input", "xpath:position"]
+      ],
+      "value": "Test123456*"
+    }, {
+      "id": "5c58eecb-939c-4f3f-8cd3-3d22f895f275",
+      "comment": "",
+      "command": "click",
+      "target": "id=repeatPassword",
+      "targets": [
+        ["id=repeatPassword", "id"],
+        ["name=form-control password-confirm", "name"],
+        ["css=#repeatPassword", "css:finder"],
+        ["xpath=//input[@id='repeatPassword']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b84ef170-028f-4397-803c-4297c78a2422",
+      "comment": "",
+      "command": "type",
+      "target": "id=repeatPassword",
+      "targets": [
+        ["id=repeatPassword", "id"],
+        ["name=form-control password-confirm", "name"],
+        ["css=#repeatPassword", "css:finder"],
+        ["xpath=//input[@id='repeatPassword']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "Test123456*"
+    }, {
+      "id": "813ff0bc-bdff-4a9e-8450-98ac85e41926",
+      "comment": "",
+      "command": "click",
+      "target": "css=.greenStyle",
+      "targets": [
+        ["css=.greenStyle", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/button", "xpath:idRelative"],
+        ["xpath=//form/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Sign up')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "f1146b83-1ed3-4fdd-a17c-62ae7e789238",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.mat-mdc-snack-bar-action",
+      "targets": [
+        ["css=.mat-mdc-snack-bar-action", "css:finder"],
+        ["xpath=//div[@id='mat-snack-bar-container-live-1']/div/simple-snack-bar/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "04144cf6-0449-49ba-b37f-37dc56cd5d92",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.mat-mdc-snack-bar-action",
+      "targets": [
+        ["css=.mat-mdc-snack-bar-action", "css:finder"],
+        ["xpath=//div[@id='mat-snack-bar-container-live-1']/div/simple-snack-bar/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "db3b6d9b-f2b8-4ed4-b016-5158543eccd2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.mat-mdc-snack-bar-action",
+      "targets": [
+        ["css=.mat-mdc-snack-bar-action", "css:finder"],
+        ["xpath=//div[@id='mat-snack-bar-container-live-1']/div/simple-snack-bar/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "991d242b-4805-4b55-b6fe-167202225872",
+      "comment": "",
+      "command": "click",
+      "target": "css=.stat-row-content:nth-child(2) > .content-wrapper",
+      "targets": [
+        ["css=.stat-row-content:nth-child(2) > .content-wrapper", "css:finder"],
+        ["xpath=//div[@id='stat-rows']/app-stat-row/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//app-stat-row/div/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "abd1878d-ff3a-4974-88a6-20d160c1033c",
+    "name": "new_login_test",
+    "commands": [{
+      "id": "92074d01-6bd1-4d4f-913b-d91ff3a9f7e8",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1c9cf2b4-7763-4d9b-910a-4ac63148b6b3",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1254x691",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4cbf8707-b5a1-4c86-8c1f-ec7e55fed166",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Green City",
+      "targets": [
+        ["linkText=Green City", "linkText"],
+        ["css=.nav-left-list:nth-child(4) > .url-name", "css:finder"],
+        ["xpath=//a[contains(text(),'Green City')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '#/greenCity')]", "xpath:href"],
+        ["xpath=//li[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Green City')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "fe89edf4-1f94-48c5-be55-87f0c2b94855",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,550)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "40930357-fe6e-45b1-9913-329d32f3be29",
+      "comment": "",
+      "command": "click",
+      "target": "css=.header_sign-up-btn > span",
+      "targets": [
+        ["css=.header_sign-up-btn > span", "css:finder"],
+        ["xpath=//li[2]/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Зареєструватися')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ca332f1b-032d-42d1-8cd7-428c4b6e3efc",
+      "comment": "",
+      "command": "click",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=email", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/input", "xpath:idRelative"],
+        ["xpath=//form/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7baaeee1-2c5d-4d6f-85f4-c777e9355881",
+      "comment": "",
+      "command": "type",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=email", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/input", "xpath:idRelative"],
+        ["xpath=//form/input", "xpath:position"]
+      ],
+      "value": "iryna1212@gmail.com"
+    }, {
+      "id": "2607c5b5-f15a-46d7-bcbd-67f437fce260",
+      "comment": "",
+      "command": "click",
+      "target": "id=firstName",
+      "targets": [
+        ["id=firstName", "id"],
+        ["name=firstName", "name"],
+        ["css=#firstName", "css:finder"],
+        ["xpath=//input[@id='firstName']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bf30bb55-6441-4099-b06c-88f074bcb6fb",
+      "comment": "",
+      "command": "type",
+      "target": "id=firstName",
+      "targets": [
+        ["id=firstName", "id"],
+        ["name=firstName", "name"],
+        ["css=#firstName", "css:finder"],
+        ["xpath=//input[@id='firstName']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/input[2]", "xpath:idRelative"],
+        ["xpath=//input[2]", "xpath:position"]
+      ],
+      "value": "Test111"
+    }, {
+      "id": "5c7a17f1-b2d0-41d2-9ce9-0fa9ce19e30a",
+      "comment": "",
+      "command": "click",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=form-control password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//form/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "efa53f54-4843-46f4-8532-ec1157846cfc",
+      "comment": "",
+      "command": "type",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=form-control password", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/div/input", "xpath:idRelative"],
+        ["xpath=//form/div/input", "xpath:position"]
+      ],
+      "value": "Test1234567!"
+    }, {
+      "id": "440abeab-460d-4860-af58-e6e2208aa05f",
+      "comment": "",
+      "command": "click",
+      "target": "id=repeatPassword",
+      "targets": [
+        ["id=repeatPassword", "id"],
+        ["name=form-control password-confirm", "name"],
+        ["css=#repeatPassword", "css:finder"],
+        ["xpath=//input[@id='repeatPassword']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "885ccffa-a780-4b0f-83f4-dc39d42112df",
+      "comment": "",
+      "command": "type",
+      "target": "id=repeatPassword",
+      "targets": [
+        ["id=repeatPassword", "id"],
+        ["name=form-control password-confirm", "name"],
+        ["css=#repeatPassword", "css:finder"],
+        ["xpath=//input[@id='repeatPassword']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "Test1234567!"
+    }, {
+      "id": "86b289e8-a498-4194-a972-af780b071105",
+      "comment": "",
+      "command": "click",
+      "target": "css=.greenStyle",
+      "targets": [
+        ["css=.greenStyle", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-0']/div/div/app-auth-modal/div/div/div[2]/div/app-sign-up/div/div/form/button", "xpath:idRelative"],
+        ["xpath=//form/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Зареєструватися')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4162f88e-19e8-4581-bbca-90292fd19858",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.mat-mdc-snack-bar-action",
+      "targets": [
+        ["css=.mat-mdc-snack-bar-action", "css:finder"],
+        ["xpath=//div[@id='mat-snack-bar-container-live-1']/div/simple-snack-bar/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b9b20203-743b-45d4-a8af-133395b09138",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.mat-mdc-snack-bar-action",
+      "targets": [
+        ["css=.mat-mdc-snack-bar-action", "css:finder"],
+        ["xpath=//div[@id='mat-snack-bar-container-live-1']/div/simple-snack-bar/div[2]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4bdac941-2bc0-4ebf-8b60-b36d2f148b68",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.mat-mdc-focus-indicator",
+      "targets": [
+        ["css=.mat-mdc-focus-indicator", "css:finder"],
+        ["xpath=//div[@id='mat-snack-bar-container-live-1']/div/simple-snack-bar/div[2]/button/span[3]", "xpath:idRelative"],
+        ["xpath=//span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b803c1cc-974e-48cc-98aa-6cd664f641b8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.mat-mdc-focus-indicator",
+      "targets": [
+        ["css=.mat-mdc-focus-indicator", "css:finder"],
+        ["xpath=//div[@id='mat-snack-bar-container-live-1']/div/simple-snack-bar/div[2]/button/span[3]", "xpath:idRelative"],
+        ["xpath=//span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "9b7af282-dde1-4428-9396-9751a34af384",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["865adcb2-f399-411c-b62f-4224a8ae49d6"]
+  }],
+  "urls": ["https://www.greencity.cx.ua/"],
+  "plugins": []
+}
