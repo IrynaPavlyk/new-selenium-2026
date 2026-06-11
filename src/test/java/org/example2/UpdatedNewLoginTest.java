@@ -35,7 +35,7 @@ public class UpdatedNewLoginTest {
         Thread.sleep(2000);
         WebElement emailInput = driver.findElement(By.id("email"));
         emailInput.clear();
-        emailInput.sendKeys("iryna121200910@gmail.com");
+        emailInput.sendKeys("iryna1212040910@gmail.com");
 
         WebElement firstNameInput = driver.findElement(By.id("firstName"));
         firstNameInput.clear();
