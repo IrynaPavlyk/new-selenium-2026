@@ -3,6 +3,8 @@ package org.example2.seleniumidtest.param;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 
+import java.util.EnumSet;
+
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class EnumSorceTest {
@@ -26,5 +28,17 @@ public class EnumSorceTest {
                 size == Size.S ||
                         size == Size.M ||
                         size == Size.L, "Size should be valid: " + size);
+    }
+
+    @ParameterizedTest
+    @EnumSource(value = Size.class, mode = EnumSource.Mode.MATCH_ALL, names = "^X+L$")
+    void shouldMatchSizesStartingWithXAndEndingWithL(Size size) {
+        assertTrue(size.name().startsWith("X") && size.name().endsWith("L"));
+    }
+
+    @ParameterizedTest
+    @EnumSource(value = Size.class, mode = EnumSource.Mode.MATCH_ANY, names = {"^S$", "^M$", "^L$"})
+    void shouldMatchAnyOfSmallMediumLange(Size size) {
+        assertTrue(EnumSet.of(Size.S, Size.M, Size.L).contains(size));
     }
 }
